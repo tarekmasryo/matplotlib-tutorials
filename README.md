@@ -3,7 +3,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10–3.12-blue.svg)](#-requirements)
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-%E2%89%A53.8-11557c.svg)](#-requirements)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](#-license)
-[![Open in Colab](https://img.shields.io/badge/Colab-Open-brightgreen.svg)](https://colab.research.google.com/github/tarekmasryo/Matplotlib-Beginner-to-Pro/blob/main/matplotlib-beginner-to-pro.ipynb)
+[![Open in Colab](https://img.shields.io/badge/Colab-Open-brightgreen.svg)](https://colab.research.google.com/github/tarekmasryo/matplotlib-tutorials/blob/main/matplotlib-beginner-to-pro.ipynb)
 [![Kaggle](https://img.shields.io/badge/Kaggle-Notebook-20beff.svg)](https://kaggle.com/code/tarekmasryo/matplotlib-beginner-to-pro)
 
 A practical, opinionated reference for **Exploratory Data Analysis (EDA) with Matplotlib**.  
@@ -25,6 +25,23 @@ We start from **beginner basics** → **intermediate customization** → **advan
 - **Toy data** generated reproducibly with `numpy.random.default_rng(42)`.  
 - **Iris** (from `scikit-learn`) for a clean, compact EDA workflow.  
 > No external downloads needed.
+
+## 📁 Repo layout
+
+```text
+.
+├── matplotlib-beginner-to-pro.ipynb
+├── data/
+│   └── raw/               # optional: local datasets (kept out of git)
+├── artifacts/             # optional: exported figures / outputs
+├── repo_utils/
+│   └── pathing.py         # local + Kaggle path helpers (for future datasets)
+├── requirements.txt
+├── environment.yml
+└── CASE_STUDY.md
+```
+
+---
 
 ---
 

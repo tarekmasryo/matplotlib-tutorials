@@ -7,3 +7,32 @@ __pycache__/
 env/
 venv/
 ENV/
+
+# ===== Level B (No Overkill) =====
+
+# venv
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Data & artifacts (keep folders via .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+
+artifacts/*
+!artifacts/.gitkeep
+
+# Common outputs
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.html

@@ -1,0 +1,13 @@
+name: mpl-pro
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib>=3.8
+  - scipy
+  - scikit-learn
+  - seaborn
+  - ipython
+  - notebook

@@ -2,3 +2,7 @@ numpy
 pandas
 matplotlib
 seaborn
+scipy
+scikit-learn
+ipython
+notebook

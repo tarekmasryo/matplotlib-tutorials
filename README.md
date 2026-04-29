@@ -1,103 +1,122 @@
-# 📈 Matplotlib — Beginner-to-Pro 🎯
+# 📊 Matplotlib Beginner to Pro
 
-[![Python](https://img.shields.io/badge/Python-3.10–3.12-blue.svg)](#-requirements)
-[![Matplotlib](https://img.shields.io/badge/Matplotlib-%E2%89%A53.8-11557c.svg)](#-requirements)
+[![Python](https://img.shields.io/badge/Python-3.10--3.12-blue.svg)](#-requirements)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-%3E%3D3.8-11557c.svg)](#-requirements)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](#-license)
 [![Open in Colab](https://img.shields.io/badge/Colab-Open-brightgreen.svg)](https://colab.research.google.com/github/tarekmasryo/matplotlib-tutorials/blob/main/matplotlib-beginner-to-pro.ipynb)
-[![Kaggle](https://img.shields.io/badge/Kaggle-Notebook-20beff.svg)](https://kaggle.com/code/tarekmasryo/matplotlib-beginner-to-pro)
+[![Kaggle](https://img.shields.io/badge/Kaggle-Notebook-20beff.svg)](https://www.kaggle.com/code/tarekmasryo/matplotlib-beginner-to-pro)
 
-A practical, opinionated reference for **Exploratory Data Analysis (EDA) with Matplotlib**.  
-We start from **beginner basics** → **intermediate customization** → **advanced patterns**, and finish with a **compact, Kaggle-ready EDA pipeline**.
+A practical, Matplotlib-first guide to Python data visualization for real analysis, reporting, and dashboard-style communication.
 
----
+The notebook starts with beginner plotting patterns, moves into customization and advanced layouts, and ends with a compact Iris EDA workflow plus a reusable visualization cheat sheet.
 
-## 🚀 Why this notebook?
-- Clean, modular examples you can drop into real projects.  
-- Short cells + clear plots = easy to follow.  
-- Covers both *when to use what* and hands-on code.  
-- Ends with a reusable **Mini EDA pipeline** (Iris).  
-- Performance-minded tips: **hexbin**, **rasterized scatter**, **LineCollection**.  
-- Consistent visuals via a tiny helper: **`use_style()`**.
+## 🎯 Why this project
 
----
+This repository is designed as a reusable reference for building clean, readable Matplotlib figures in notebooks, reports, and dashboard prototypes.
 
-## 📂 Datasets Used
-- **Toy data** generated reproducibly with `numpy.random.default_rng(42)`.  
-- **Iris** (from `scikit-learn`) for a clean, compact EDA workflow.  
-> No external downloads needed.
+It focuses on three practical goals:
 
-## 📁 Repo layout
+- Teach the core Matplotlib workflow through small, focused examples.
+- Show when to use common chart types during EDA and reporting.
+- Provide polished patterns for annotations, layout control, dense plots, model-style visuals, and stakeholder-facing figures.
+
+## 🧭 Notebook contents
+
+- Setup, reproducibility, and style helpers
+- Beginner plots: line, scatter, bar, histogram, KDE, ECDF, box, violin, and stacked area charts
+- Intermediate customization: subplots, annotations, legends, date formatting, and tick formatting
+- Advanced patterns: grouped bars, twin axes, broken axis, inset zoom, 3D surface, hexbin, rasterized scatter, and LineCollection
+- Pandas and Matplotlib interoperability
+- Iris EDA mini-pipeline with class balance, distributions, correlation heatmap, and scatter matrix
+- Storytelling examples for KPI-style and operational visuals
+- Best practices, pitfalls, and a compact cheat sheet
+
+## 📁 Repository layout
 
 ```text
 .
 ├── matplotlib-beginner-to-pro.ipynb
-├── data/
-│   └── raw/               # optional: local datasets (kept out of git)
-├── artifacts/             # optional: exported figures / outputs
-├── repo_utils/
-│   └── pathing.py         # local + Kaggle path helpers (for future datasets)
+├── artifacts/
+│   └── .gitkeep
+├── CASE_STUDY.md
+├── CHANGELOG.md
 ├── requirements.txt
 ├── environment.yml
-└── CASE_STUDY.md
+├── LICENSE
+└── README.md
 ```
 
----
+## 🚀 Quick start
 
----
+### Option 1: pip
 
-## 📖 Notebook Outline
-- **Setup & Style Helpers** – reproducibility, unified theme, quick gallery.  
-- **Beginner Plots** – line, scatter, bar/barh, histogram (linear vs log), KDE, ECDF, box/violin, stacked area.  
-- **Intermediate Customization** – subplots, annotations, legends, time-series formatting, tick formatters.  
-- **Advanced Patterns** – grouped/stacked bars, twin axes, broken axis, inset, 3D surface, dense clouds (hexbin/rasterized), fast multi-lines (LineCollection).  
-- **Pandas × Matplotlib Interop** – quick wins: line/rolling/area + sanity checks.  
-- **EDA Mini-Pipeline (Iris)** – class balance, histograms, species scatter, correlation heatmap, box/violin, scatter matrix.  
-- **Best Practices & Pitfalls** – what to avoid + export tips.  
-- **Cheat Sheet** – minimal examples with common gotchas.
-
----
-
-## ⚡ Quick Start
 ```bash
-# clone
-git clone https://github.com/tarekmasryo/matplotlib-tutorials
+git clone https://github.com/tarekmasryo/matplotlib-tutorials.git
 cd matplotlib-tutorials
 
-# option A: pip
-python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+python -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 
-# option B: conda
-conda env create -f environment.yml && conda activate mpl-pro
-
-# launch
 jupyter notebook matplotlib-beginner-to-pro.ipynb
 ```
-Or open directly on **Colab** / **Kaggle** via the badges above.
 
----
+On Windows PowerShell, activate the virtual environment with:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+### Option 2: conda
+
+```bash
+conda env create -f environment.yml
+conda activate mpl-pro
+jupyter notebook matplotlib-beginner-to-pro.ipynb
+```
+
+You can also open the notebook directly on Kaggle or Colab using the badges at the top of this README.
 
 ## 📦 Requirements
-- Python **3.10–3.12**  
-- `numpy`, `pandas`, `matplotlib (>=3.8)`, `scipy` (for `gaussian_kde`), `scikit-learn` (Iris)
 
-_Optional (sharper inline plots in notebooks):_
+- Python 3.10 to 3.12
+- NumPy
+- Pandas
+- Matplotlib 3.8 or newer
+- SciPy
+- scikit-learn
+- IPython
+- Jupyter Notebook
+
+No external dataset download is required. The notebook uses reproducible toy data and the built-in Iris dataset from scikit-learn.
+
+## 🔁 Reproducibility
+
+All synthetic examples use a fixed random seed:
+
 ```python
-# %config InlineBackend.figure_format = "retina"
+SEED = 42
+rng = np.random.default_rng(SEED)
 ```
 
----
+The ROC and operational examples are synthetic and are included only to demonstrate visualization patterns. They are not presented as real model evaluation results.
 
-## ✅ Reproducibility
-All randomness flows through one generator for stable results across runs/machines:
-```python
-rng = np.random.default_rng(42)
-# rng.normal / rng.lognormal / rng.integers / ...
-```
+## 🛠️ How to reuse this notebook
 
+Use it as a practical reference when you need to:
 
+- Build quick EDA figures.
+- Improve the readability of notebook charts.
+- Prepare report-ready Matplotlib visuals.
+- Prototype dashboard-style charts before moving to an app layer.
+- Create consistent plots for ML experiments and stakeholder summaries.
 
-## 📜 License
-MIT © [Tarek Masryo](https://github.com/tarekmasryo)
+## 📝 Related write-up
 
----
+See [`CASE_STUDY.md`](CASE_STUDY.md) for a short summary of the project goals, design choices, and reuse path.
+
+## 📄 License
+
+MIT License. See [`LICENSE`](LICENSE) for details.
+
+Copyright © Tarek Masryo.

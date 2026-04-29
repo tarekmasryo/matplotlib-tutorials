@@ -3,11 +3,10 @@ channels:
   - conda-forge
 dependencies:
   - python=3.11
-  - numpy
-  - pandas
+  - numpy>=1.26
+  - pandas>=2.1
   - matplotlib>=3.8
-  - scipy
-  - scikit-learn
-  - seaborn
-  - ipython
-  - notebook
+  - scipy>=1.11
+  - scikit-learn>=1.3
+  - ipython>=8.0
+  - notebook>=7.0

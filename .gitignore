@@ -1,38 +1,35 @@
+# Python
 __pycache__/
-.ipynb_checkpoints/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-ENV/
+*.py[cod]
+*$py.class
 
-# ===== Level B (No Overkill) =====
-
-# venv
+# Virtual environments
 .venv/
-env/
 venv/
+env/
 ENV/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# IDE
+# IDE/editor files
 .vscode/
 .idea/
 
-# Data & artifacts (keep folders via .gitkeep)
-data/raw/*
-!data/raw/.gitkeep
+# Local environment files
+.env
+.env.*
 
+# Generated outputs
 artifacts/*
 !artifacts/.gitkeep
-
-# Common outputs
 *.png
 *.jpg
 *.jpeg
+*.svg
 *.pdf
 *.html
+
+# OS files
+.DS_Store
+Thumbs.db

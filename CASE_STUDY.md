@@ -61,7 +61,6 @@ The notebook emphasizes titles, axis labels, legends, annotations, and short cap
 The notebook was reviewed for:
 
 - clean execution without notebook error outputs
-- English-only notebook content
 - consistent educational structure
 - clear synthetic-example disclaimers
 - no external dataset dependency
